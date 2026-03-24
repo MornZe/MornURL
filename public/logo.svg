@@ -1,0 +1,6 @@
+<svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 圆角正方形背景 -->
+  <rect x="3" y="3" width="36" height="36" rx="10" fill="currentColor"/>
+  <!-- 圆字母 M -->
+  <path d="M14 29 V16 L17.5 16 L21 24 L24.5 16 L28 16 V29 L25 29 L25 19 L21 27 L17 19 L17 29 Z" fill="white"/>
+</svg>
